@@ -1,0 +1,19 @@
+# Add patterns here to exclude files and directories from Claude Code's context
+# Similar to .gitignore syntax
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
